@@ -1,22 +1,16 @@
-## Hi there 👋
+Hi, I'm Carsten 👋
 
-## 🤔 Looking for help...
+I am a Dipl.-Ing. (FH) in Process Informatics & Automation Technology working at the intersection of Energy Systems, Industrial Automation, and Modern Software Development.
+• ⚡ Day Job: Product Owner & Application Engineer for Power Plant Controllers (EZA-Regler) & Grid Integration (e.g. VDE-AR-N 4110 / 4120 / 4130, EN50549).
+• 🐳 Tech & Infrastructure: Containerizing industrial and edge workloads (Docker, Multi-Arch / ARM32 & ARM64, Embedded Linux) and working with time-series databases (Apache IoTDB, InfluxDB).
+• 🏠 Side Projects: Building custom integrations for Home Assistant (Python / asyncio), self-hosting services like Forgejo, and tinkering with ESP32/ESPHome hardware.
 
-### Starting with Github
+🔍 Featured Areas on this Profile
 
-See [Github Skills](https://skills.github.com/)
+• Industrial & Edge Containers: Multi-architecture setups (armv7 / arm64 / amd64) for databases and industrial protocols like Modbus.
+• Smart Home & Self-Hosting: Custom Home Assistant components and Docker stacks for home automation.
+• Embedded & Microcontrollers: Firmware and hardware bridges based on ESP32/ESP8266.
 
-<!--
-**KruseCarsten/KruseCarsten** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📫 Connect with me
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• LinkedIn: linkedin.com/in/krusecarsten
